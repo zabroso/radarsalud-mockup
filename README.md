@@ -1,8 +1,8 @@
-# radarsalud
+# radarsalud-mockup
 
 Mockup en React de un sistema de licitaciones públicas, con datos ficticios.
 
-**Demo:** https://zabroso.github.io/radarsalud/
+**Demo:** https://zabroso.github.io/radarsalud-mockup/
 
 ## Módulos
 - **Buscador** con filtros duros y scraper simulado de la información completa de cada licitación.
